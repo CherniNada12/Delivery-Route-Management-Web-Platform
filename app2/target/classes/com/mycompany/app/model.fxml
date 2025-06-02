@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.mycompany.app.controller.ModelController" stylesheets="@styles.css">
+    <!-- This is the dynamic content area -->
+    <StackPane fx:id="contentArea" alignment="CENTER">
+        <VBox alignment="TOP_CENTER" spacing="20" style="-fx-padding: 20 0 0 0;">
+            <!-- Title Label -->
+            <Label fx:id="titleLabel" text="Les tournées de livraison" 
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: black;" />
+
+            <!-- Map Area -->
+            <WebView fx:id="mapView" prefHeight="470.0" prefWidth="600.0" />
+            
+            <!-- Button to Redirect -->
+            <Button fx:id="livraisonButton" text="Vérifier les Livraisons" 
+                    styleClass="action-button" 
+                    onAction="#redirectToLivraison" />
+        </VBox>
+    </StackPane>
+
+    <!-- Progress Indicator -->
+    <ProgressIndicator fx:id="spinner" prefWidth="50.0" prefHeight="50.0" visible="false" />
+</StackPane>

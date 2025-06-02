@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f277c00ea4194a3cf0d2ceb5b85824c6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f277c00ea4194a3cf0d2ceb5b85824c6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f277c00ea4194a3cf0d2ceb5b85824c6 = L.map(
+                "map_f277c00ea4194a3cf0d2ceb5b85824c6",
+                {
+                    center: [34.7407, 10.7605],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4e2c7ee5e5d81f71cc04856714b39cc9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4e2c7ee5e5d81f71cc04856714b39cc9.addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var marker_21720030ad8c863feb8fefdd806c9857 = L.marker(
+                [34.7407, 10.7605],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_54ca1a4960c22e10cf0ecb4733ef7e48 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_21720030ad8c863feb8fefdd806c9857.setIcon(icon_54ca1a4960c22e10cf0ecb4733ef7e48);
+        
+    
+        var popup_c289725b0447b9ee04c4e338bfccb456 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a31abc30a4c0a602e25ee68f879f2078 = $(`<div id="html_a31abc30a4c0a602e25ee68f879f2078" style="width: 100.0%; height: 100.0%;">Entrepôt (Sfax)</div>`)[0];
+                popup_c289725b0447b9ee04c4e338bfccb456.setContent(html_a31abc30a4c0a602e25ee68f879f2078);
+            
+        
+
+        marker_21720030ad8c863feb8fefdd806c9857.bindPopup(popup_c289725b0447b9ee04c4e338bfccb456)
+        ;
+
+        
+    
+    
+            var poly_line_bc36f57d131d4ab8ca7aef87348342fd = L.polyline(
+                [[34.7407, 10.7605], [35.8256, 10.6368]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_039cec0951cc87956509b5b9d7ae4e6d = L.polyline(
+                [[35.8256, 10.6368], [36.4572, 10.7613]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_3741baefd2b6bc493711fdfb6588e4a2 = L.polyline(
+                [[36.4572, 10.7613], [37.2758, 9.873]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_760da8a301432f874600f1240045ad07 = L.polyline(
+                [[37.2758, 9.873], [35.6612, 9.876]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_bcabe3c942395f99d54fb72189e1b1a1 = L.polyline(
+                [[35.6612, 9.876], [35.1667, 8.8333]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_8b8e77b23ed11d37f72fad295f476adb = L.polyline(
+                [[35.1667, 8.8333], [34.7407, 10.7605]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var marker_415eaf3240df83ead1d76f44797e4165 = L.marker(
+                [35.8256, 10.6368],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_9ae0f7af079d4f8372cd1bb06b0ced5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_415eaf3240df83ead1d76f44797e4165.setIcon(icon_9ae0f7af079d4f8372cd1bb06b0ced5e);
+        
+    
+        var popup_cbd3ce7677b7fadf41c493c62dacfa15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fcadbd20019e14e32b2ceaa73fb0cf4 = $(`<div id="html_6fcadbd20019e14e32b2ceaa73fb0cf4" style="width: 100.0%; height: 100.0%;">Client 1: Moez Khemiri (Sousse)</div>`)[0];
+                popup_cbd3ce7677b7fadf41c493c62dacfa15.setContent(html_6fcadbd20019e14e32b2ceaa73fb0cf4);
+            
+        
+
+        marker_415eaf3240df83ead1d76f44797e4165.bindPopup(popup_cbd3ce7677b7fadf41c493c62dacfa15)
+        ;
+
+        
+    
+    
+            var marker_73d41d7cff7dd33f662854340f3adf33 = L.marker(
+                [35.8256, 10.6368],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_1a0c6322883013aa44a4bd926b4f3e1c = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: red; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                1\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_73d41d7cff7dd33f662854340f3adf33.setIcon(div_icon_1a0c6322883013aa44a4bd926b4f3e1c);
+        
+    
+            var marker_dde46e2d69de1ca3d702a6c5c4b93571 = L.marker(
+                [36.4572, 10.7613],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_bd96e420357bd8cea3f2eb8faad3af0d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_dde46e2d69de1ca3d702a6c5c4b93571.setIcon(icon_bd96e420357bd8cea3f2eb8faad3af0d);
+        
+    
+        var popup_83ee7251a05ddbc5f61e6b141fb6abd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e2ef9c9fd631d4bf6b4c32f48bc63a2 = $(`<div id="html_3e2ef9c9fd631d4bf6b4c32f48bc63a2" style="width: 100.0%; height: 100.0%;">Client 2: Sami Jebali (Nabeul)</div>`)[0];
+                popup_83ee7251a05ddbc5f61e6b141fb6abd1.setContent(html_3e2ef9c9fd631d4bf6b4c32f48bc63a2);
+            
+        
+
+        marker_dde46e2d69de1ca3d702a6c5c4b93571.bindPopup(popup_83ee7251a05ddbc5f61e6b141fb6abd1)
+        ;
+
+        
+    
+    
+            var marker_89aa8b7a8296e63d57cf714a160679f0 = L.marker(
+                [36.4572, 10.7613],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_110ec3b9c47c56a7d962daea43e480a3 = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: red; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                2\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_89aa8b7a8296e63d57cf714a160679f0.setIcon(div_icon_110ec3b9c47c56a7d962daea43e480a3);
+        
+    
+            var marker_692f9808fc5e7f25bae5296e6caa3f35 = L.marker(
+                [37.2758, 9.873],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_cd908e99c05788814b91b2bae70599d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_692f9808fc5e7f25bae5296e6caa3f35.setIcon(icon_cd908e99c05788814b91b2bae70599d7);
+        
+    
+        var popup_a4a077aac10097c5a1e17e224bcd375e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28ce6aac3d3f14e8499342fafff006ca = $(`<div id="html_28ce6aac3d3f14e8499342fafff006ca" style="width: 100.0%; height: 100.0%;">Client 3: Ali Mansouri (Bizerte)</div>`)[0];
+                popup_a4a077aac10097c5a1e17e224bcd375e.setContent(html_28ce6aac3d3f14e8499342fafff006ca);
+            
+        
+
+        marker_692f9808fc5e7f25bae5296e6caa3f35.bindPopup(popup_a4a077aac10097c5a1e17e224bcd375e)
+        ;
+
+        
+    
+    
+            var marker_fd19b9db420cd05b9cc21f9977db19c9 = L.marker(
+                [37.2758, 9.873],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_cc2cfabf0a71c78898eb64ed4fc4aa4c = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: red; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                3\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_fd19b9db420cd05b9cc21f9977db19c9.setIcon(div_icon_cc2cfabf0a71c78898eb64ed4fc4aa4c);
+        
+    
+            var marker_cc451fb6a5a92f0e0fe7ce310c07be42 = L.marker(
+                [35.6612, 9.876],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_abf7a9f75cdc3ee3a47ead94f7591768 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_cc451fb6a5a92f0e0fe7ce310c07be42.setIcon(icon_abf7a9f75cdc3ee3a47ead94f7591768);
+        
+    
+        var popup_238b1102e1ecdbd3040cf0988b6e838e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecc05101d42ef2e0ede5fe48680d68d4 = $(`<div id="html_ecc05101d42ef2e0ede5fe48680d68d4" style="width: 100.0%; height: 100.0%;">Client 4: Leila Chikhaoui (Kairouan)</div>`)[0];
+                popup_238b1102e1ecdbd3040cf0988b6e838e.setContent(html_ecc05101d42ef2e0ede5fe48680d68d4);
+            
+        
+
+        marker_cc451fb6a5a92f0e0fe7ce310c07be42.bindPopup(popup_238b1102e1ecdbd3040cf0988b6e838e)
+        ;
+
+        
+    
+    
+            var marker_74f8a00de6960ca3f0e0bdcb907a3beb = L.marker(
+                [35.6612, 9.876],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_50e547a73c3783adfaa6eba5f8cfb5bc = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: red; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                4\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_74f8a00de6960ca3f0e0bdcb907a3beb.setIcon(div_icon_50e547a73c3783adfaa6eba5f8cfb5bc);
+        
+    
+            var marker_b3c983fba3c90c6b787b9111656dd4c2 = L.marker(
+                [35.1667, 8.8333],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_e902c6c3ef994967476fd0171aa8c431 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_b3c983fba3c90c6b787b9111656dd4c2.setIcon(icon_e902c6c3ef994967476fd0171aa8c431);
+        
+    
+        var popup_b0e900b0efa526bd9900994a545e3996 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eaa620663ceb8433fff292d7d4cb9772 = $(`<div id="html_eaa620663ceb8433fff292d7d4cb9772" style="width: 100.0%; height: 100.0%;">Client 5: Khaled Jaziri (Kasserine)</div>`)[0];
+                popup_b0e900b0efa526bd9900994a545e3996.setContent(html_eaa620663ceb8433fff292d7d4cb9772);
+            
+        
+
+        marker_b3c983fba3c90c6b787b9111656dd4c2.bindPopup(popup_b0e900b0efa526bd9900994a545e3996)
+        ;
+
+        
+    
+    
+            var marker_c9328db1fac63c47781dbc87affb129e = L.marker(
+                [35.1667, 8.8333],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_289152ded903574cfbb84b133fc6290d = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: red; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                5\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_c9328db1fac63c47781dbc87affb129e.setIcon(div_icon_289152ded903574cfbb84b133fc6290d);
+        
+    
+            var poly_line_3bc55a230c0823bace2cc91100206456 = L.polyline(
+                [[34.7407, 10.7605], [34.7408, 10.7603]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_660d0cec17c7280753fd783ec315f684 = L.polyline(
+                [[34.7408, 10.7603], [33.9192, 8.1292]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_d421e00f4ca388a8f7e9cab5828463eb = L.polyline(
+                [[33.9192, 8.1292], [33.8869, 9.5375]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_03d80f96a39cdc43c4d4ef004666354c = L.polyline(
+                [[33.8869, 9.5375], [33.8833, 10.0972]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_9ceb49d2e5bb4d3cca85f2c5ab4b1a98 = L.polyline(
+                [[33.8833, 10.0972], [33.3572, 10.4989]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var poly_line_a48bd0810472f0e490c477de4e014d01 = L.polyline(
+                [[33.3572, 10.4989], [34.7407, 10.7605]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var marker_d839199fecc5231b8a3ce28b878c342a = L.marker(
+                [34.7408, 10.7603],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_ee238ee7413984f5fbe7a76729190351 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_d839199fecc5231b8a3ce28b878c342a.setIcon(icon_ee238ee7413984f5fbe7a76729190351);
+        
+    
+        var popup_7c3fa2fe0c1b7e481587ea36a39be261 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1bc2b714d2da56d6637c41b66d9e343 = $(`<div id="html_f1bc2b714d2da56d6637c41b66d9e343" style="width: 100.0%; height: 100.0%;">Client 1: Fatma Ben Ali (Sfax)</div>`)[0];
+                popup_7c3fa2fe0c1b7e481587ea36a39be261.setContent(html_f1bc2b714d2da56d6637c41b66d9e343);
+            
+        
+
+        marker_d839199fecc5231b8a3ce28b878c342a.bindPopup(popup_7c3fa2fe0c1b7e481587ea36a39be261)
+        ;
+
+        
+    
+    
+            var marker_79a65e05d15ef5942ee9fe10940cea41 = L.marker(
+                [34.7408, 10.7603],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_7dd3716e48de1acc34a60f76790f9f64 = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: blue; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                1\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_79a65e05d15ef5942ee9fe10940cea41.setIcon(div_icon_7dd3716e48de1acc34a60f76790f9f64);
+        
+    
+            var marker_1ace7cd3892b2a2311eb018ebf230d2a = L.marker(
+                [33.9192, 8.1292],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_a42b3dfd4d9e6b220cbf59ef14c73373 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_1ace7cd3892b2a2311eb018ebf230d2a.setIcon(icon_a42b3dfd4d9e6b220cbf59ef14c73373);
+        
+    
+        var popup_b31657b1ee0fd16bf89eb1357ad237e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_195dc3a759bf9cf10fa47fefd3832336 = $(`<div id="html_195dc3a759bf9cf10fa47fefd3832336" style="width: 100.0%; height: 100.0%;">Client 2: Rami Derbel (Tozeur)</div>`)[0];
+                popup_b31657b1ee0fd16bf89eb1357ad237e2.setContent(html_195dc3a759bf9cf10fa47fefd3832336);
+            
+        
+
+        marker_1ace7cd3892b2a2311eb018ebf230d2a.bindPopup(popup_b31657b1ee0fd16bf89eb1357ad237e2)
+        ;
+
+        
+    
+    
+            var marker_4d3e23344014ccecd194489238ec865a = L.marker(
+                [33.9192, 8.1292],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_6f12011fe46bcd3e70fcf8314ea5c1bd = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: blue; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                2\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_4d3e23344014ccecd194489238ec865a.setIcon(div_icon_6f12011fe46bcd3e70fcf8314ea5c1bd);
+        
+    
+            var marker_8cf4b0b17e22947767ec0f39c07cf5a2 = L.marker(
+                [33.8869, 9.5375],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_a6ec6a35335473c4c07c4a01755be501 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_8cf4b0b17e22947767ec0f39c07cf5a2.setIcon(icon_a6ec6a35335473c4c07c4a01755be501);
+        
+    
+        var popup_41448698ce0a43e9c2469ada49e9448b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_554a8999875c9aaca3b747ecd2f54283 = $(`<div id="html_554a8999875c9aaca3b747ecd2f54283" style="width: 100.0%; height: 100.0%;">Client 3: Ahmed Ali (Tunis)</div>`)[0];
+                popup_41448698ce0a43e9c2469ada49e9448b.setContent(html_554a8999875c9aaca3b747ecd2f54283);
+            
+        
+
+        marker_8cf4b0b17e22947767ec0f39c07cf5a2.bindPopup(popup_41448698ce0a43e9c2469ada49e9448b)
+        ;
+
+        
+    
+    
+            var marker_589a86283524db53de28838c6750f4ff = L.marker(
+                [33.8869, 9.5375],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_d44a748558c311909be2f27b9fc1ed65 = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: blue; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                3\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_589a86283524db53de28838c6750f4ff.setIcon(div_icon_d44a748558c311909be2f27b9fc1ed65);
+        
+    
+            var marker_7f4faedf09c760558e212e418079f86d = L.marker(
+                [33.8833, 10.0972],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_2b2db25df1606f530ea3fe91602987bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_7f4faedf09c760558e212e418079f86d.setIcon(icon_2b2db25df1606f530ea3fe91602987bf);
+        
+    
+        var popup_28e4e094419f4e5d513a9c5490829b79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4facee87c1bee118ac4f4a99e9b0f3c5 = $(`<div id="html_4facee87c1bee118ac4f4a99e9b0f3c5" style="width: 100.0%; height: 100.0%;">Client 4: Mariem Boussetta (Gabes)</div>`)[0];
+                popup_28e4e094419f4e5d513a9c5490829b79.setContent(html_4facee87c1bee118ac4f4a99e9b0f3c5);
+            
+        
+
+        marker_7f4faedf09c760558e212e418079f86d.bindPopup(popup_28e4e094419f4e5d513a9c5490829b79)
+        ;
+
+        
+    
+    
+            var marker_fe704d8218dbc8526d7b504ab1c601ff = L.marker(
+                [33.8833, 10.0972],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_eedc8ce148096bf1ac4e67751791c301 = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: blue; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                4\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_fe704d8218dbc8526d7b504ab1c601ff.setIcon(div_icon_eedc8ce148096bf1ac4e67751791c301);
+        
+    
+            var marker_dc2103d707ffe324862bebe54078208e = L.marker(
+                [33.3572, 10.4989],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var icon_0c18ac79670b6dd1bc71dcc46f890762 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_dc2103d707ffe324862bebe54078208e.setIcon(icon_0c18ac79670b6dd1bc71dcc46f890762);
+        
+    
+        var popup_64a05a46ef662b662c5ec8d6e9436fa7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edf78602402c9ba100b83e39ae53d986 = $(`<div id="html_edf78602402c9ba100b83e39ae53d986" style="width: 100.0%; height: 100.0%;">Client 5: Wissal Messaoudi (Medenine)</div>`)[0];
+                popup_64a05a46ef662b662c5ec8d6e9436fa7.setContent(html_edf78602402c9ba100b83e39ae53d986);
+            
+        
+
+        marker_dc2103d707ffe324862bebe54078208e.bindPopup(popup_64a05a46ef662b662c5ec8d6e9436fa7)
+        ;
+
+        
+    
+    
+            var marker_cba761744cfc237b0b9459a98f0369e7 = L.marker(
+                [33.3572, 10.4989],
+                {
+}
+            ).addTo(map_f277c00ea4194a3cf0d2ceb5b85824c6);
+        
+    
+            var div_icon_f9d8dff497d578782903226bf4940640 = L.divIcon({
+  "html": "\n                            \u003cdiv style=\"font-size: 16px; font-weight: bold; \n                                        color: black; background-color: blue; \n                                        border-radius: 50%; text-align: center; \n                                        width: 20px; height: 20px; line-height: 20px;\"\u003e\n                                5\n                            \u003c/div\u003e\n                        ",
+  "className": "empty",
+});
+            marker_cba761744cfc237b0b9459a98f0369e7.setIcon(div_icon_f9d8dff497d578782903226bf4940640);
+        
+</script>
+</html>

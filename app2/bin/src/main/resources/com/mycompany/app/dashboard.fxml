@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+
+<BorderPane fx:id="rootPane" stylesheets="@styles.css" xmlns:fx="http://javafx.com/fxml" fx:controller="com.mycompany.app.controller.DashboardController">
+   <top>
+    <VBox styleClass="header">
+        <HBox alignment="CENTER_LEFT" spacing="20">
+            <padding>
+                <Insets top="20" right="30" bottom="20" left="30"/>
+            </padding>
+            <ImageView fx:id="logoImage" fitHeight="100" fitWidth="130" pickOnBounds="true" preserveRatio="true">
+                <image>
+                    <Image url="@images/logo1.png"/>
+                </image>
+            </ImageView>
+
+            <!-- Ajouter un espace vide pour pousser le nom de l'utilisateur à droite -->
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <!-- Nom de l'utilisateur aligné à droite -->
+            <Label fx:id="welcomeLabel" styleClass="welcome-label" text="user"/>
+        </HBox>
+    </VBox>
+</top>
+
+    
+    <left>
+        <VBox styleClass="sidebar" spacing="10">
+            <padding>
+                <Insets top="30" right="10" bottom="20" left="10"/>
+            </padding>
+
+            <Label text="MENU PRINCIPAL" style="-fx-text-fill: #95a5a6; -fx-font-size: 12px; -fx-padding: 0 0 10 20;"/>
+
+            <Button styleClass="nav-button">
+                <graphic>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/dash.png"/>
+                            </image>
+                        </ImageView>
+                        <Label text="Tableau de bord"/>
+                    </HBox>
+                </graphic>
+            </Button>
+
+            <Button onAction="#handleClientsClick" styleClass="nav-button">
+                <graphic>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/gens.png"/>
+                            </image>
+                        </ImageView>
+                        <Label text="Clients"/>
+                    </HBox>
+                </graphic>
+            </Button>
+
+            <Button onAction="#handleEntreprisesClick" styleClass="nav-button">
+                <graphic>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/batiment.png"/>
+                            </image>
+                        </ImageView>
+                        <Label text="Entreprises"/>
+                    </HBox>
+                </graphic>
+            </Button>
+
+            <Button onAction="#handleCommandeClick" styleClass="nav-button">
+                <graphic>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/commande.png"/>
+                            </image>
+                        </ImageView>
+                        <Label text="Commandes"/>
+                    </HBox>
+                </graphic>
+            </Button>
+            
+            
+             <Button onAction="#handleVehiculesClick" styleClass="nav-button">
+                <graphic>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/vehicule.png"/>
+                            </image>
+                        </ImageView>
+                        <Label text="Vehicules"/>
+                    </HBox>
+                </graphic>
+            </Button>
+
+
+           
+        </VBox>
+    </left>
+    
+    <center>
+        <StackPane styleClass="content-area">
+            <padding>
+                <Insets top="30" right="30" bottom="30" left="30"/>
+            </padding>
+        </StackPane>
+    </center>
+</BorderPane>

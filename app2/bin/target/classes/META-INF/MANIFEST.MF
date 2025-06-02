@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 23
+Class-Path: javafx-controls-19.0.2.1.jar javafx-controls-19.0.2.1-win.ja
+ r javafx-fxml-19.0.2.1.jar javafx-fxml-19.0.2.1-win.jar javafx-graphics
+ -19.0.2.1.jar javafx-graphics-19.0.2.1-win.jar javafx-base-19.0.2.1.jar
+  javafx-base-19.0.2.1-win.jar javafx-web-19.0.2.1.jar javafx-web-19.0.2
+ .1-win.jar javafx-media-19.0.2.1.jar javafx-media-19.0.2.1-win.jar mysq
+ l-connector-java-8.0.29.jar protobuf-java-3.19.4.jar jbcrypt-0.4.jar js
+ on-20230227.jar fontawesomefx-8.9.jar
+Main-Class: com.mycompany.app.Main
+Created-By: Maven Integration for Eclipse
+

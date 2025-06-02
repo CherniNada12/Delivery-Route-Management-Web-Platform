@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sélection de localisation</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script>
+    let map;
+    let marker;
+
+    // Initialize the map
+    function initMap() {
+		map = L.map('map').setView([33.8869, 9.5375], 7);
+       // map = L.map('map').setView([33.5731, -7.5898], 13); // Default coordinates
+        
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Add a click event to the map
+        map.on('click', function (e) {
+            if (marker) {
+                map.removeLayer(marker);
+            }
+            marker = L.marker(e.latlng).addTo(map);
+            
+            // Fetch the city using reverse geocoding
+            fetchCityFromCoordinates(e.latlng.lat, e.latlng.lng);
+        });
+    }
+
+    function centerMap(lng, lat) {
+        if (!map) {
+            initMap();
+        }
+        const position = [lat, lng];
+        map.setView(position, 13);
+        if (marker) {
+            map.removeLayer(marker);
+        }
+        marker = L.marker(position).addTo(map);
+    }
+    // Reverse geocoding to get the city
+	function fetchCityFromCoordinates(lat, lng) {
+	    const url = `https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}`;
+	    
+	    fetch(url)
+	        .then(response => response.json())
+	        .then(data => {
+	            console.log(data); // Affichez la réponse pour déboguer
+	            let city = "Inconnu";
+	            if (data.address) {
+	                if (data.address.city) {
+	                    city = data.address.city;
+	                } else if (data.address.town) {
+	                    city = data.address.town;
+	                } else if (data.address.village) {
+	                    city = data.address.village;
+	                } else if (data.address.county) {
+	                    city = data.address.county;
+	                }
+	            }
+	            console.log("City:", city);
+	            javaController.updateCoordinates(lat, lng, city);
+	        })
+	        .catch(error => {
+	            console.error("Erreur lors de la récupération de la ville :", error);
+	            javaController.updateCoordinates(lat, lng, "Unknown");
+	        });
+	}
+
+
+    // Initialize the map when the window loads
+    window.onload = initMap;
+</script>
+
+</body>
+</html>

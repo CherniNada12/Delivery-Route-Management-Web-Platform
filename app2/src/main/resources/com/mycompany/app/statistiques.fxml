@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.layout.BorderPane?>
+
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.mycompany.app.controller.StatistiqueController"
+            styleClass="dashboard" stylesheets="@styles.css">
+    
+    <padding>
+        <Insets top="10" right="20" bottom="10" left="20"/>
+    </padding>
+    
+    <top>
+        <Label text="Tableau de bord" styleClass="dashboard-title"/>
+    </top>
+    
+    <center>
+        <VBox spacing="30">
+            <!-- Cards Section -->
+            <HBox spacing="10" alignment="CENTER">
+                <!-- Card 1 -->
+                <VBox styleClass="dashboard-card">
+                    <Label text="Entreprises" styleClass="card-title"/>
+                    <Label fx:id="totalCompaniesLabel" text="0" styleClass="card-value"/>
+                </VBox>
+                
+                <!-- Card 2 -->
+                <VBox styleClass="dashboard-card">
+                    <Label text="Commandes non livrés" styleClass="card-title"/>
+                    <Label fx:id="nonDeliveredOrdersCount" text="0" styleClass="card-value"/>
+                </VBox>
+                
+                <!-- Card 3 -->
+                <VBox styleClass="dashboard-card">
+                    <Label text="Commandes En Retard" styleClass="card-title"/>
+                    <Label fx:id="delayedOrdersCount" text="0" styleClass="card-value"/>
+                </VBox>
+                
+                <!-- Card 4 -->
+                <VBox styleClass="dashboard-card">
+                    <Label text="Vehicules" styleClass="card-title"/>
+                    <Label fx:id="nbvehicules" text="0" styleClass="card-value"/>
+                </VBox>
+            </HBox>
+            
+            <!-- Charts Section -->
+            <HBox spacing="10" alignment="CENTER">
+                <VBox styleClass="chart-container" prefWidth="800" prefHeight="1500">
+    <Label text="Top 3 Entreprises Fidèles" styleClass="chart-title"/>
+    <PieChart fx:id="topCompaniesChart" styleClass="pie-chart"/>
+    
+</VBox>
+
+<VBox  alignment="CENTER" styleClass="chart-container" prefWidth="800" prefHeight="1500" spacing="9" style="-fx-background-color: white;-fx-padding: 20;-fx-background-radius: 10;">
+                    <Label text="Commandes par Période" style="-fx-text-fill: black; -fx-font-size: 18px;"/>
+                    
+                    <!-- Radio Buttons for selecting period -->
+                    <HBox spacing="9" alignment="CENTER">
+                        <RadioButton fx:id="dailyRadioButton" text="Jour" toggleGroup="$periodToggleGroup" />
+                        <RadioButton fx:id="weeklyRadioButton" text="Semaine" toggleGroup="$periodToggleGroup" />
+                        <RadioButton fx:id="monthlyRadioButton" text="Mois" toggleGroup="$periodToggleGroup" />
+                    </HBox>
+
+                    <LineChart fx:id="ordersByPeriodChart"  legendVisible="true" prefWidth="800" prefHeight="1600">
+                       <xAxis>
+    				<CategoryAxis label="Période" gapStartAndEnd="false"/>
+						</xAxis>
+
+                        <yAxis>
+                            <NumberAxis label="Nombre de Commandes"/>
+                        </yAxis>
+                    </LineChart>
+                </VBox>
+                
+                 <VBox styleClass="chart-container" alignment="CENTER" spacing="20" style="-fx-background-color: white;-fx-padding: 20;-fx-background-radius: 10;" prefWidth="800" prefHeight="1200">
+                    <Label text="Top 5 Villes par Commandes" style="-fx-text-fill: black; -fx-font-size: 18px;"/>
+                    <BarChart fx:id="cityOrdersChart" legendVisible="false">
+                        <xAxis>
+                            <CategoryAxis label="Villes"/>
+                        </xAxis>
+                        <yAxis>
+                            <NumberAxis label="Nombre de Commandes par mois "/>
+                        </yAxis>
+                    </BarChart>
+                </VBox>  
+               
+            </HBox>
+            
+            
+            
+        </VBox>
+    </center>
+</BorderPane>

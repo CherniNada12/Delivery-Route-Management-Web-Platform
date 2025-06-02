@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.mycompany.app.controller.CommandeController" stylesheets="@styles.css">
+    
+    <!-- contentArea StackPane -->
+    <StackPane fx:id="contentArea" alignment="CENTER">
+    <VBox spacing="20" styleClass="content-container">
+        <padding>
+            <Insets top="20" right="20" bottom="20" left="20"/>
+        </padding>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button fx:id="btnAjouter" text="Ajouter" onAction="#handleAjouter" styleClass="action-button">
+                <graphic>
+                    <ImageView fitHeight="20" fitWidth="20">
+                        <image>
+                            <Image url="@images/ajouter.png"/>
+                        </image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            
+            
+            
+                <Button fx:id="btnModifier" text="Modifier" onAction="#handleModifier" styleClass="action-button">
+        <graphic>
+            <ImageView fitHeight="20" fitWidth="20">
+                <image>
+                    <Image url="@images/crayon.png"/>
+                </image>
+            </ImageView>
+        </graphic>
+    </Button>
+  
+     <Button fx:id="btnSupprimer" text="Supprimer" onAction="#handleSupprimer" styleClass="action-button">
+        <graphic>
+            <ImageView fitHeight="20" fitWidth="20">
+                <image>
+                    <Image url="@images/supprimer.png"/>
+                </image>
+            </ImageView>
+        </graphic>
+    </Button>          
+            
+             <!-- Bouton Générer map -->
+                <Region HBox.hgrow="ALWAYS" /> 
+                <Button fx:id="btnGenererMap" text="Générer map" onAction="#handleGenerateMap" styleClass="action-button">
+                    <graphic>
+                        <ImageView fitHeight="20" fitWidth="20">
+                            <image>
+                                <Image url="@images/map-icon.png"/> 
+                            </image>
+                        </ImageView>
+                    </graphic>
+                </Button> 
+            
+            
+            
+        </HBox>
+    
+   
+
+        <!-- Tableau des commandes -->
+        <TableView fx:id="commandesTableView" VBox.vgrow="ALWAYS" styleClass="custom-table">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colClient" text="Client" prefWidth="150"/>
+                <TableColumn fx:id="colEntreprise" text="Entreprise" prefWidth="150"/>
+                <TableColumn fx:id="colProduit" text="Produit" prefWidth="200"/>
+                <TableColumn fx:id="colPoids" text="Poids (kg)" prefWidth="100"/>
+                <TableColumn fx:id="colDateLimite" text="Date Limite" prefWidth="150"/>
+                <TableColumn fx:id="colEtat" text="État" prefWidth="100"/>
+                <TableColumn fx:id="colUrgent" text="Urgent" prefWidth="75"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </VBox>
+</StackPane>
+    <!-- Modal pour Ajouter/Modifier -->
+<StackPane fx:id="modalContainer" visible="false" styleClass="modal-background">
+    <VBox.margin>
+        <Insets top="0" right="0" bottom="30" left="0"/>
+    </VBox.margin>
+    <VBox styleClass="modal-content" maxWidth="400" maxHeight="600" spacing="15">
+        <Label text="Détails de la commande" styleClass="modal-title"/>
+
+        <VBox spacing="10">
+            <Label text="Client"/>
+            <ComboBox fx:id="clientComboBox" promptText="Sélectionner un client" styleClass="input-field"/>
+
+            <Label text="Entreprise"/>
+            <ComboBox fx:id="entrepriseComboBox" promptText="Sélectionner une entreprise" styleClass="input-field"/>
+
+            <Label text="Produit"/>
+            <TextField fx:id="produitField" promptText="Nom du produit" styleClass="input-field"/>
+
+            <Label text="Poids (kg)"/>
+            <TextField fx:id="poidsField" promptText="Entrez le poids" styleClass="input-field"/>
+
+            <Label text="Date Limite"/>
+            <DatePicker fx:id="dateLimitePicker" styleClass="input-field"/>
+
+            <Label text="État"/>
+            <HBox spacing="10">
+                <RadioButton fx:id="enAttenteRadioButton" text="En attente" toggleGroup="$etatToggleGroup" selected="true"/>
+                <RadioButton fx:id="enCoursRadioButton" text="En cours" toggleGroup="$etatToggleGroup"/>
+                <RadioButton fx:id="livreRadioButton" text="Livré" toggleGroup="$etatToggleGroup"/>
+            </HBox>
+
+            <Label text="Urgent"/>
+            <CheckBox fx:id="urgentCheckBox" text="Commande urgente" styleClass="input-field"/>
+        </VBox>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Annuler" onAction="#handleCancel" styleClass="cancel-button"/>
+            <Button text="Valider" onAction="#handleValidate" styleClass="validate-button"/>
+        </HBox>
+    </VBox>
+</StackPane>
+
+</StackPane>
